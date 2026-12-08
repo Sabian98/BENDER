@@ -21,6 +21,7 @@ bash flory_axis_letter/run_all.sh          # writes output/flory_axis_letter/
 | `data/saxs/traj_vs_saxs_nu.csv` | SAXS construct metadata |
 | `data/flory_axis_letter/saxs_eval_63.csv` | the 63 SASBDB constructs of at most 256 residues, with measured and simulated radii of gyration |
 | `data/flory_axis_letter/marsh_2010_table_s1.csv` | the 32 IDPs with measured hydrodynamic radii and sequences from Table S1 of Marsh and Forman-Kay, *Biophys. J.* 2010, 98, 2383 |
+| `data/flory_axis_letter/saxs63_chi2.csv` | reduced χ² of the simulated scattering profiles of the 63 constructs, stored so the pipeline runs without the SASBDB profiles (set `SASBDB_PROFILES` to a folder of the deposited `.dat` files and `manifest.tsv` to recompute it) |
 | `data/flory_axis_letter/exclude_rice_japonica.txt` | 1,422 *Oryza sativa* subsp. *japonica* entries removed from every analysis (1,254 of them in the analyzed set), from `analysis/rice_ref_match.py` |
 | `data/flory_axis_letter/rice_ref_match.tsv` | every BENDER *japonica* entry with its UniProt status and whether it matches the current rice reference proteome |
 | `data/flory_axis_letter/uniprot_annotations.tsv` | Gene Ontology terms and UniProt keywords, retrieved 2026-11-08 with `analysis/fetch_go.py` |
@@ -56,6 +57,8 @@ python flory_axis_letter/analysis/rice_ref_match.py output/flory_axis_letter/bio
 | `analysis/desc.py` | sequence descriptors for constructs outside BENDER | used by `saxs_map.py` |
 | `analysis/saxs_map.py` | sequence-only map of ν_eff against SAXS (`saxs63_with_map.csv`) | Figure 4, Section S7, Table S8 |
 | `analysis/rh_ch_check.py` | nonlinear model against measured hydrodynamic radii, and the charge-hydropathy plot (`tab_rh.tex`) | Section S9, Table S10 |
+| `analysis/saxs_chi2.py` | reduced χ² between Debye profiles of the simulated ensembles and the SASBDB profiles (`saxs63_chi2.csv`) | Section S7, Table S8 |
+| `analysis/revision_checks.py` | fit accounting, robustness to the exponent, chain length and split-half convergence, size measures of the two branches, and charge patterning | Section S11, Tables S13 to S16 |
 | `analysis/fetch_go.py`, `go_enrich.py` | Gene Ontology and keyword enrichment (`go.tsv`) | Figure 5, Table S9 |
 | `figures/make_figures.py` | Figures 2 to 5 | |
 | `figures/make_si.py` | Figures S1 and S2, Tables S1 to S9 | |

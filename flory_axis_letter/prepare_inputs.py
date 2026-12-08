@@ -1,9 +1,13 @@
 """Build the per-sequence input table of the Flory-axis letter from the tables in data/.
 
-The letter compares CALVADOS-2 and MPIPI-Recharged on the same sequences. This script joins the CALVADOS-2 table
-(data/bender_bio/BENDER_BIO.csv, where nu_orig and rg_orig are the CALVADOS-2 values) with the MPIPI-Recharged
-features (data/mpipi_recharged/recharged_300K_features.csv, where nu and rg are the MPIPI-Recharged values) and marks
-the sequences whose Flory fit reaches R^2 >= 0.99 in each force field (nu_ok_cal, nu_ok_rech). Withdrawn rice
+The letter compares CALVADOS-2 and MPIPI-Recharged on the same sequences. Both exponents are the primary BENDER
+estimator (bender_common.flory: root-mean-square distance per residue pair averaged per separation s, A0 s^nu fitted for
+s >= 5, all production frames). This script takes the CALVADOS-2 exponent, its R^2 and Rg from
+data/bender_bio/BENDER_BIO.csv (columns nu, nu_fit_r2, rg, written to nu_orig, nu_fit_r2, rg_orig), the MPIPI-Recharged
+exponent and its R^2 from data/mpipi_recharged/recharged_300K_nu.csv (written to nu, nu_r2) and the other
+MPIPI-Recharged properties from recharged_300K_features.csv, and marks the sequences whose fit reaches R^2 >= 0.99 in
+each force field (nu_ok_cal, nu_ok_rech). The older pre-reanalysis CALVADOS-2 values (nu_orig in BENDER_BIO.csv) are
+not used. Withdrawn rice
 entries listed in data/flory_axis_letter/exclude_rice_japonica.txt are removed.
 
 Usage: python prepare_inputs.py            writes <BENDER_OUT>/flory_axis_letter/bio.csv
@@ -22,10 +26,15 @@ R2_MIN = 0.99
 def main():
     cal = pd.read_csv(DATA / "bender_bio" / "BENDER_BIO.csv", low_memory=False)
     rch = pd.read_csv(DATA / "mpipi_recharged" / "recharged_300K_features.csv", low_memory=False)
+    rnu = pd.read_csv(DATA / "mpipi_recharged" / "recharged_300K_nu.csv")[["UniProt_ID", "nu", "nu_r2"]]
+    # primary CALVADOS-2 exponent and Rg (BENDER_BIO columns nu and rg) under the names the analyses use
+    cal = cal.drop(columns=["nu_orig", "rg_orig"]).assign(nu_orig=cal["nu"], rg_orig=cal["rg"])
     # Ensemble columns that both tables share (nu, rg, A0, contact-network properties) take the MPIPI-Recharged
     # values; the CALVADOS-2 values stay in the *_orig columns and nu_fit_r2.
     cal = cal.drop(columns=[c for c in rch.columns if c in cal.columns and c != "UniProt_ID"])
     bio = cal.merge(rch, on="UniProt_ID", how="left", validate="one_to_one")
+    # MPIPI-Recharged exponent and R^2 from the canonical table (all production frames, as for CALVADOS-2)
+    bio = bio.drop(columns=["nu", "nu_r2"]).merge(rnu, on="UniProt_ID", how="left", validate="one_to_one")
     # Rice (Oryza sativa subsp. japonica) entries that UniProt has deleted and that share no 20-residue segment with the
     # current rice reference proteome (analysis/rice_ref_match.py) are no longer rice gene models and are left out.
     excl = set((DATA / "flory_axis_letter" / "exclude_rice_japonica.txt").read_text().split())

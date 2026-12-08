@@ -37,7 +37,7 @@ INK, MUTED, GRID = '#333333', '#777777', '#E5E5E5'
 # BENDER-MT 'state-light' palette (code/figfont.py): color encodes force field, taxa are separated by panel or text label
 CAL, RCH, GG_FILL, GG_LINE, TERRA, SLATE, RED = '#6FA3D2', '#E3A35A', '#C5E0C4', '#3A6E38', '#AC7D5C', '#537A9E', '#CA534E'
 FFC = {'nu_orig': CAL, 'nu': RCH}
-WINDOW = (0.49, 0.60)
+WINDOW = (0.49, 0.62)
 GOOD_SOLVENT = 0.588
 FF = [('nu_orig', 'CALVADOS-2', '-', 'o'), ('nu', 'Mpipi-Recharged', '--', 'o')]
 BINS = np.arange(0.38, 0.76, 0.02)
@@ -109,11 +109,12 @@ def window(ax, ymark=True):
     ax.axvline(GOOD_SOLVENT, color=MUTED, lw=0.6, ls=':', zorder=1)
 
 
-def binned(g, col, var, minn=10):
+def binned(g, col, var, minn=10, spread='sem'):
+    """Binned mean of var along col, with the standard error (spread='sem') or standard deviation ('std')."""
     b = pd.cut(g[col], BINS)
-    m = g.groupby(b, observed=True)[var].agg(['mean', 'sem', 'size'])
+    m = g.groupby(b, observed=True)[var].agg(['mean', spread, 'size'])
     m = m[m['size'] >= minn]
-    return np.array([i.mid for i in m.index]), m['mean'].values, m['sem'].values
+    return np.array([i.mid for i in m.index]), m['mean'].values, m[spread].values
 
 
 def hinge(x, y):
@@ -175,8 +176,8 @@ def fig1(d, out):
             if var == 'NCPR':
                 ax.axhline(0, color=MUTED, lw=0.5)
             for col, ffn, ls, _ in FF:
-                x, y, e = binned(g, col, var)
-                ax.fill_between(x, y - e, y + e, color=FFC[col], alpha=0.22, lw=0)
+                x, y, e = binned(g, col, var, spread='std')
+                ax.fill_between(x, y - e, y + e, color=FFC[col], alpha=0.13, lw=0)
                 ax.plot(x, y, ls=ls, color=FFC[col], lw=1.3)
             if i == 0:
                 ax.set_title(k, color=INK, fontsize=7.5)
@@ -185,7 +186,7 @@ def fig1(d, out):
             ax.set_xlim(0.40, 0.72); ax.set_xticks([0.45, 0.55, 0.65])
     handles = [Line2D([], [], color=CAL, lw=1.3, ls='-', label='CALVADOS-2'),
                Line2D([], [], color=RCH, lw=1.3, ls='--', label='Mpipi-Recharged'),
-               Patch(color='#EFEFEF', label=r'Common window ($\nu$ 0.49 to 0.60)'),
+               Patch(color='#EFEFEF', label=r'Common window ($\nu$ 0.49 to 0.62)'),
                Line2D([], [], color=MUTED, lw=0.6, ls=':', label=r'Good solvent ($\nu$ = 0.588)')]
     fig.legend(handles=handles, loc='lower center', ncol=4, frameon=False, bbox_to_anchor=(0.5, -0.01))
     fig.supxlabel(r'Flory exponent $\nu$', y=0.04, fontsize=7.5)
@@ -267,8 +268,8 @@ def fig2(d, out):
         b.plot(range(5), rs, ls=ls, color=FFC[col], lw=1.3, marker='o' if fi == 0 else 's', ms=4.5, mec='white', mew=0.5, label=ffn)
     b.set_xticks(range(5)); b.set_xticklabels(labels, fontsize=5.5)
     b.set_xlabel('|NCPR| bin'); b.set_ylabel(r'Spearman $\rho$ (FCR, $\nu$)'); b.set_ylim(-0.34, 0.5)
-    b.text(0.02, 0.97, 'Added charge expands chains', transform=b.transAxes, color=MUTED, fontsize=6, va='top')
-    b.text(0.02, 0.03, 'Added charge compacts chains', transform=b.transAxes, color=MUTED, fontsize=6, va='bottom')
+    b.text(0.02, 0.97, r'Added charge raises $\nu$', transform=b.transAxes, color=MUTED, fontsize=6, va='top')
+    b.text(0.02, 0.03, r'Added charge lowers $\nu$', transform=b.transAxes, color=MUTED, fontsize=6, va='bottom')
     b.legend(frameon=False, loc='upper left', bbox_to_anchor=(0.0, 0.9))
     panel(b, 'c', 'The effect of charge changes sign', x=-0.3, y=1.04)
 

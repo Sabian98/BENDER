@@ -93,7 +93,7 @@ def main(bio, gg, saxs, meta, go, figdir, out):
             s = data[(data.aN > lo) & (data.aN <= hi)] if lo > 0 else data[data.aN <= hi]
             r = spearmanr(s.FCR, s[col]); cells.append(f'{f(r.correlation, 2)} ({len(s)})')
         rows.append([ffn] + cells)
-    tex_table(f'{out}/tab_branches.tex', 'Spearman $\\rho$ between FCR and $\\nu$ within bins of $|$NCPR$|$, with the number of IDPs in parentheses. Negative values mean that added charge compacts chains and positive values mean that it expands them.',
+    tex_table(f'{out}/tab_branches.tex', 'Spearman $\\rho$ between FCR and $\\nu$ within bins of $|$NCPR$|$, with the number of IDPs in parentheses. Negative values mean that added charge lowers $\\nu$ and positive values mean that it raises $\\nu$.',
               'tab:branches', ['Force field'] + ELAB, rows, 'lccccc')
 
     # S5 diagram of states
@@ -141,16 +141,20 @@ def main(bio, gg, saxs, meta, go, figdir, out):
     # S7 SAXS constructs
     x = pd.read_csv(saxs); mm = pd.read_csv(meta)[['traj_id', 'protein_name']].drop_duplicates('traj_id')
     x = x.merge(mm, on='traj_id', how='left').sort_values(['taxon', 'traj_id'])
+    x = x.merge(pd.read_csv(os.path.join(os.path.dirname(saxs), 'saxs63_chi2.csv'))[['traj_id', 'chi2_cal', 'chi2_rech']], on='traj_id', how='left', validate='one_to_one')
+    fc = lambda v: f(v, 2) if v < 10 else f(v, 1)
     def clean(s):
         s = str(s)
         if len(s) > 26:
             s = s[:26].rsplit(' ', 1)[0].rstrip(' (,') + '...'
-        return s.replace('&', '\\&').replace('_', '\\_').replace('%', '\\%').replace('#', '\\#')
+        return s.replace('Δ', '$\\Delta$').replace('&', '\\&').replace('_', '\\_').replace('%', '\\%').replace('#', '\\#')
     rows = [[r.sasbdb_id, clean(r.protein_name), r.taxon.replace('Other vertebrate', 'Vertebrate'), 'yes' if r.set == 'strict' else 'no', r.n_res, f(r.saxs_rg_nm, 2), f(r.nueff_saxs, 3), f(r.nueff_cal_sim, 3),
-             f(r.nueff_rech_sim, 3), f(r.pred_nueff_cal, 3), f(r.pred_nueff_rech, 3), f(r.FCR, 2), f(r.NCPR, 2)] for r in x.itertuples()]
-    tex_table(f'{out}/tab_saxs.tex', 'The 63 SAXS constructs. Measured radius of gyration (nm) and effective exponent, $\\nu_\\mathrm{eff}$ from direct simulation in \\textsc{calvados-2} (C2) and Mpipi-Recharged (MR), $\\nu_\\mathrm{eff}$ from the nonlinear model trained on each force field, and the charge descriptors of each construct. Strict constructs meet both disorder criteria, and the others lack a UniProt mapping.',
-              'tab:saxs', ['SASBDB', 'Protein', 'Taxon', 'Strict', '$N$', '$R_g$', '$\\nu_\\mathrm{eff}$', 'C2 sim.', 'MR sim.', 'C2 model', 'MR model', 'FCR', 'NCPR'],
-              rows, 'lllclrrrrrrrr', longtable=True)
+             f(r.nueff_rech_sim, 3), f(r.pred_nueff_cal, 3), f(r.pred_nueff_rech, 3), fc(r.chi2_cal), fc(r.chi2_rech), f(r.FCR, 2), f(r.NCPR, 2)] for r in x.itertuples()]
+    tex_table(f'{out}/tab_saxs.tex', 'The 63 SAXS constructs. Measured radius of gyration (nm) and effective exponent, $\\nu_\\mathrm{eff}$ from direct simulation in \\textsc{calvados-2} (C2) and Mpipi-Recharged (MR), $\\nu_\\mathrm{eff}$ from the nonlinear model trained on each force field, the reduced $\\chi^2$ between the simulated and measured scattering profiles in each force field, and the charge descriptors of each construct. '
+              'Each simulated profile was computed from the bead coordinates with the Debye equation, interpolated onto the measured $q$ values between 0.05 and 2.5~nm$^{-1}$, and matched to the data with a scale factor and a flat background chosen by weighted least squares, so $\\chi^2$ has $N_q - 2$ degrees of freedom. '
+              'Strict constructs meet both disorder criteria, and the others lack a UniProt mapping.',
+              'tab:saxs', ['SASBDB', 'Protein', 'Taxon', 'Strict', '$N$', '$R_g$', '$\\nu_\\mathrm{eff}$', 'C2 sim.', 'MR sim.', 'C2 model', 'MR model', 'C2 $\\chi^2$', 'MR $\\chi^2$', 'FCR', 'NCPR'],
+              rows, 'lllclrrrrrrrrrr', longtable=True)
 
     # S8 GO
     G8 = pd.read_csv(go, sep='\t'); rows = []
@@ -204,12 +208,12 @@ def main(bio, gg, saxs, meta, go, figdir, out):
     for j, k in enumerate(TAXA):
         sub = d[d.kingdom == k]
         for i, (v, lab) in enumerate(extra):
-            ax = axes[i, j]; ax.axvspan(0.49, 0.60, color='#EFEFEF', lw=0, zorder=0)
+            ax = axes[i, j]; ax.axvspan(0.49, 0.62, color='#EFEFEF', lw=0, zorder=0)
             ax.axvline(0.588, color=MUTED, lw=0.6, ls=':')
             for col, ffn, c, ls in FF:
-                b = pd.cut(sub[col], BINS); q = sub.groupby(b, observed=True)[v].agg(['mean', 'sem', 'size']); q = q[q['size'] >= 10]
+                b = pd.cut(sub[col], BINS); q = sub.groupby(b, observed=True)[v].agg(['mean', 'std', 'size']); q = q[q['size'] >= 10]
                 xs = np.array([t.mid for t in q.index])
-                ax.fill_between(xs, q['mean'] - q['sem'], q['mean'] + q['sem'], color=c, alpha=0.22, lw=0)
+                ax.fill_between(xs, q['mean'] - q['std'], q['mean'] + q['std'], color=c, alpha=0.18, lw=0)
                 ax.plot(xs, q['mean'], ls=ls, color=c, lw=1.2)
             if i == 0: ax.set_title(k, fontsize=7.5, color=INK)
             if j == 0: ax.set_ylabel(lab)

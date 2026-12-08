@@ -25,9 +25,20 @@ done
 
 echo "3. SAXS map"
 $PY "$L/analysis/saxs_map.py" "$BIO" "$DATA/flory_axis_letter/saxs_eval_63.csv" "$OUT" > "$OUT/logs/saxs_map.out"
+# Reduced chi-squared against the SASBDB profiles (Table S8). The profiles (.dat and manifest.tsv, retrieved
+# 2026-12-08) are not redistributed here; without them the stored data/flory_axis_letter/saxs63_chi2.csv is used.
+PROF=${SASBDB_PROFILES:-$DATA/saxs/sasbdb_profiles}
+if [ -f "$PROF/manifest.tsv" ]; then
+  $PY "$L/analysis/saxs_chi2.py" "$DATA/flory_axis_letter/saxs_eval_63.csv" "$DATA/saxs/figures" "$PROF" "$OUT" > "$OUT/logs/saxs_chi2.out"
+else
+  cp "$DATA/flory_axis_letter/saxs63_chi2.csv" "$OUT/saxs63_chi2.csv"
+fi
 
 echo "3b. Hydrodynamic radii and charge-hydropathy plot (Section S9, Table S10)"
 $PY "$L/analysis/rh_ch_check.py" "$BIO" "$DATA/flory_axis_letter/marsh_2010_table_s1.csv" "$OUT/si" > "$OUT/logs/rh_ch_check.out"
+
+echo "3c. Revision checks: accounting, robustness, convergence, size measures (Section S11, Tables S13 to S16)"
+$PY "$L/analysis/revision_checks.py" "$BIO" "$OUT/si" > "$OUT/logs/revision_checks.out"
 
 echo "4. Gene Ontology enrichment"
 # data/flory_axis_letter/uniprot_annotations.tsv was retrieved on 2026-11-08 with
