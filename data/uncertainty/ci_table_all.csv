@@ -1,0 +1,295 @@
+block,key,statistic,estimate,lo,hi,n,unit,method,quoted,matches
+sequence-level,nu_r_all,"Pearson r of nu, CALVADOS-2 vs MPIPI-Recharged, all sequences",0.803,0.7884,0.8173,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_rho_all,"Spearman rho of nu, the same",0.8032,0.7944,0.8121,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,dnu_mean,mean delta-nu (MPIPI-Recharged minus CALVADOS-2),0.0001,-0.0009,0.001,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,dnu_sd,SD of delta-nu,0.0496,0.0475,0.0518,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,dnu_loa_low,lower 95% limit of agreement of delta-nu,-0.0971,-0.1023,-0.0924,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,dnu_loa_high,upper 95% limit of agreement of delta-nu,0.0973,0.0938,0.1009,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,dnu_mae,mean absolute delta-nu,0.0295,0.0287,0.0303,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_r_Mammals,"Pearson r of nu between force fields, Mammals",0.7775,0.7259,0.8236,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_r_Fungi,"Pearson r of nu between force fields, Fungi",0.6332,0.5884,0.6865,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_r_Plants,"Pearson r of nu between force fields, Plants",0.7709,0.7403,0.8015,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_r_Protists,"Pearson r of nu between force fields, Protists",0.7903,0.7566,0.8217,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_r_Bacteria,"Pearson r of nu between force fields, Bacteria",0.8704,0.8475,0.8916,10282,,cluster bootstrap (CD-HIT 40% clusters),0.87,1.0
+sequence-level,nu_r_Viruses,"Pearson r of nu between force fields, Viruses",0.8263,0.7928,0.8577,10282,,cluster bootstrap (CD-HIT 40% clusters),0.826,1.0
+sequence-level,nu_r_length_removed,Pearson r of nu between length residuals,0.7778,0.7608,0.7941,10282,,cluster bootstrap (CD-HIT 40% clusters),0.778,1.0
+sequence-level,nu_r_both_fits_ok,"Pearson r of nu, sequences whose fits both reach R2 >= 0.99",0.7728,0.7628,0.7831,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,rg_r,Pearson r of Rg between force fields,0.9684,0.9654,0.9711,10282,,cluster bootstrap (CD-HIT 40% clusters),0.968,1.0
+sequence-level,rg_rel_diff_mean,"mean relative Rg difference, MPIPI-Recharged vs CALVADOS-2",2.8112,2.6436,2.968,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,share_abs_dnu_gt_0p10,share of sequences with |delta-nu| > 0.10,3.9389,3.5888,4.3185,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,share_abs_dnu_gt_0p10_Protists,"the same, Protists",9.3133,7.6632,11.0904,10282,%,cluster bootstrap (CD-HIT 40% clusters),9.3,1.0
+sequence-level,sampling_share_var_dnu,share of the variance of delta-nu that is sampling noise (block SE),10.0926,9.2699,10.9472,10282,%,cluster bootstrap (CD-HIT 40% clusters),10.0,1.0
+sequence-level,nu_rho_length_C2,"Spearman rho of nu with length, CALVADOS-2",-0.4762,-0.4917,-0.4601,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.48,1.0
+sequence-level,nu_rho_length_MR,"the same, MPIPI-Recharged",-0.4427,-0.4579,-0.4261,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_length_R2_C2,"variance of nu explained by length, CALVADOS-2",11.2824,10.3254,12.2732,10282,%,cluster bootstrap (CD-HIT 40% clusters),11.0,1.0
+sequence-level,nu_taxon_adds_C2,"added by taxon, CALVADOS-2",0.3283,0.179,0.6136,10282,%,cluster bootstrap (CD-HIT 40% clusters),0.3,1.0
+sequence-level,nu_length_R2_MR,"variance of nu explained by length, MPIPI-Recharged",11.4379,10.5024,12.3594,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,nu_taxon_adds_MR,"added by taxon, MPIPI-Recharged",0.4241,0.2385,0.7792,10282,%,cluster bootstrap (CD-HIT 40% clusters),0.4,1.0
+sequence-level,rg_length_R2_C2,"variance of Rg explained by length, CALVADOS-2",83.9384,82.835,85.0327,10282,%,cluster bootstrap (CD-HIT 40% clusters),84.0,1.0
+sequence-level,rg_taxon_adds_C2,"added by taxon, CALVADOS-2 (Rg)",0.1401,0.0937,0.2197,10282,%,cluster bootstrap (CD-HIT 40% clusters),0.1,1.0
+sequence-level,contested_n,size of the contested class (class fixed from the full data),709.0,660.975,761.0,10282,sequences,cluster bootstrap (CD-HIT 40% clusters),709.0,1.0
+sequence-level,contested_dnu_mean,"mean delta-nu, contested class",-0.0373,-0.0439,-0.0315,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.037,1.0
+sequence-level,rest_dnu_mean,"mean delta-nu, all other sequences",0.0029,0.002,0.0038,10282,,cluster bootstrap (CD-HIT 40% clusters),0.003,1.0
+sequence-level,contested_share_Mammals,share of Mammals sequences in the contested class,4.6289,3.5481,5.7582,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,contested_share_Fungi,share of Fungi sequences in the contested class,1.6265,1.0152,2.2997,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,contested_share_Plants,share of Plants sequences in the contested class,12.4692,11.1621,13.7586,10282,%,cluster bootstrap (CD-HIT 40% clusters),12.5,1.0
+sequence-level,contested_share_Protists,share of Protists sequences in the contested class,2.54,1.6349,3.5056,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,contested_share_Bacteria,share of Bacteria sequences in the contested class,6.578,5.7055,7.4904,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+sequence-level,contested_share_Viruses,share of Viruses sequences in the contested class,9.9512,8.1516,11.8644,10282,%,cluster bootstrap (CD-HIT 40% clusters),10.0,1.0
+"SAXS, primary",saxs_primary_mare_CALVADOS-2,"mean absolute relative error of Rg, CALVADOS-2, 63 primary constructs",8.0119,6.2692,9.9856,63,%,cluster bootstrap over proteins,8.0,1.0
+"SAXS, primary",saxs_primary_r_CALVADOS-2,"Pearson r of Rg with SAXS, CALVADOS-2, 63 primary constructs",0.9461,0.9158,0.9722,63,,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_bias_CALVADOS-2,"mean signed relative error of Rg, CALVADOS-2, 63 primary constructs",-2.1856,-5.007,0.8714,63,%,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_mare_MPIPI-Recharged,"mean absolute relative error of Rg, MPIPI-Recharged, 63 primary constructs",10.1012,7.6181,12.5108,63,%,cluster bootstrap over proteins,10.1,1.0
+"SAXS, primary",saxs_primary_r_MPIPI-Recharged,"Pearson r of Rg with SAXS, MPIPI-Recharged, 63 primary constructs",0.9357,0.9056,0.9697,63,,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_bias_MPIPI-Recharged,"mean signed relative error of Rg, MPIPI-Recharged, 63 primary constructs",2.2296,-1.7566,6.3873,63,%,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_mare_MPIPI-GG,"mean absolute relative error of Rg, MPIPI-GG, 63 primary constructs",10.7028,8.4742,13.1306,63,%,cluster bootstrap over proteins,10.7,1.0
+"SAXS, primary",saxs_primary_r_MPIPI-GG,"Pearson r of Rg with SAXS, MPIPI-GG, 63 primary constructs",0.9443,0.9076,0.9684,63,,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_bias_MPIPI-GG,"mean signed relative error of Rg, MPIPI-GG, 63 primary constructs",4.6987,0.9643,8.5119,63,%,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_share_closest_C2,"share of constructs for which CALVADOS-2 is closest of the three, comparison, 63 primary constructs",46.0317,32.3477,59.0909,63,%,cluster bootstrap over proteins,,
+"SAXS, primary",saxs_primary_mare_diff_MR_minus_C2,"MPIPI-Recharged minus CALVADOS-2 mean absolute relative error, comparison, 63 primary constructs",2.0893,-0.5611,4.6809,63,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_mare_CALVADOS-2,"mean absolute relative error of Rg, CALVADOS-2, 53 primary constructs independent of the CALVADOS-2 training set",8.5581,6.5048,10.7174,53,%,cluster bootstrap over proteins,8.6,1.0
+"SAXS, independent",saxs_independent_r_CALVADOS-2,"Pearson r of Rg with SAXS, CALVADOS-2, 53 primary constructs independent of the CALVADOS-2 training set",0.9333,0.8953,0.9684,53,,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_bias_CALVADOS-2,"mean signed relative error of Rg, CALVADOS-2, 53 primary constructs independent of the CALVADOS-2 training set",-2.5548,-5.6985,1.1707,53,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_mare_MPIPI-Recharged,"mean absolute relative error of Rg, MPIPI-Recharged, 53 primary constructs independent of the CALVADOS-2 training set",9.0511,6.7697,11.4948,53,%,cluster bootstrap over proteins,9.1,1.0
+"SAXS, independent",saxs_independent_r_MPIPI-Recharged,"Pearson r of Rg with SAXS, MPIPI-Recharged, 53 primary constructs independent of the CALVADOS-2 training set",0.926,0.8928,0.973,53,,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_bias_MPIPI-Recharged,"mean signed relative error of Rg, MPIPI-Recharged, 53 primary constructs independent of the CALVADOS-2 training set",0.8786,-2.6598,5.2063,53,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_mare_MPIPI-GG,"mean absolute relative error of Rg, MPIPI-GG, 53 primary constructs independent of the CALVADOS-2 training set",10.2365,7.7947,12.9763,53,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_r_MPIPI-GG,"Pearson r of Rg with SAXS, MPIPI-GG, 53 primary constructs independent of the CALVADOS-2 training set",0.9328,0.8896,0.9642,53,,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_bias_MPIPI-GG,"mean signed relative error of Rg, MPIPI-GG, 53 primary constructs independent of the CALVADOS-2 training set",4.1158,0.2583,8.1384,53,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_share_closest_C2,"share of constructs for which CALVADOS-2 is closest of the three, comparison, 53 primary constructs independent of the CALVADOS-2 training set",39.6226,25.5319,53.7044,53,%,cluster bootstrap over proteins,,
+"SAXS, independent",saxs_independent_mare_diff_MR_minus_C2,"MPIPI-Recharged minus CALVADOS-2 mean absolute relative error, comparison, 53 primary constructs independent of the CALVADOS-2 training set",0.493,-1.75,2.6731,53,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_mare_CALVADOS-2,"mean absolute relative error of Rg, CALVADOS-2, all 77 constructs",8.0214,6.3241,9.9261,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_r_CALVADOS-2,"Pearson r of Rg with SAXS, CALVADOS-2, all 77 constructs",0.9499,0.92,0.9734,77,,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_bias_CALVADOS-2,"mean signed relative error of Rg, CALVADOS-2, all 77 constructs",-1.545,-4.035,1.4263,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_mare_MPIPI-Recharged,"mean absolute relative error of Rg, MPIPI-Recharged, all 77 constructs",10.5631,8.2546,12.8142,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_r_MPIPI-Recharged,"Pearson r of Rg with SAXS, MPIPI-Recharged, all 77 constructs",0.9304,0.8987,0.9626,77,,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_bias_MPIPI-Recharged,"mean signed relative error of Rg, MPIPI-Recharged, all 77 constructs",2.5459,-1.2473,6.4987,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_mare_MPIPI-GG,"mean absolute relative error of Rg, MPIPI-GG, all 77 constructs",10.8119,8.7043,13.082,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_r_MPIPI-GG,"Pearson r of Rg with SAXS, MPIPI-GG, all 77 constructs",0.9494,0.9203,0.9694,77,,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_bias_MPIPI-GG,"mean signed relative error of Rg, MPIPI-GG, all 77 constructs",4.6417,1.337,8.181,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_share_closest_C2,"share of constructs for which CALVADOS-2 is closest of the three, comparison, all 77 constructs",48.0519,36.4834,59.5292,77,%,cluster bootstrap over proteins,,
+"SAXS, all",saxs_all_mare_diff_MR_minus_C2,"MPIPI-Recharged minus CALVADOS-2 mean absolute relative error, comparison, all 77 constructs",2.5418,0.3086,4.7402,77,%,cluster bootstrap over proteins,,
+hnRNPA1 variants,bremer_mare_CALVADOS-2,"mean absolute relative error of Rg, CALVADOS-2",2.4268,1.7247,3.1111,20,%,bootstrap over variants,2.4,1.0
+hnRNPA1 variants,bremer_bias_CALVADOS-2,"mean signed relative error of Rg, CALVADOS-2",2.3379,1.5741,3.0741,20,%,bootstrap over variants,,
+hnRNPA1 variants,bremer_r_CALVADOS-2,"Pearson r of Rg with SAXS across variants, CALVADOS-2",0.8783,0.68,0.9501,20,,bootstrap over variants,,
+hnRNPA1 variants,bremer_rho_arg_CALVADOS-2,"Spearman rho of Rg with the number of Arginine, CALVADOS-2",0.1113,-0.3369,0.5325,20,,bootstrap over variants,,
+hnRNPA1 variants,bremer_rho_aro_CALVADOS-2,"Spearman rho of Rg with the number of Aromatic residues, CALVADOS-2",0.1631,-0.2903,0.5516,20,,bootstrap over variants,,
+hnRNPA1 variants,bremer_mare_MPIPI-Recharged,"mean absolute relative error of Rg, MPIPI-Recharged",11.3927,8.524,14.4816,20,%,bootstrap over variants,11.4,1.0
+hnRNPA1 variants,bremer_bias_MPIPI-Recharged,"mean signed relative error of Rg, MPIPI-Recharged",-7.5436,-12.3019,-2.6964,20,%,bootstrap over variants,-7.5,1.0
+hnRNPA1 variants,bremer_r_MPIPI-Recharged,"Pearson r of Rg with SAXS across variants, MPIPI-Recharged",0.0081,-0.4646,0.4866,20,,bootstrap over variants,0.01,1.0
+hnRNPA1 variants,bremer_rho_arg_MPIPI-Recharged,"Spearman rho of Rg with the number of Arginine, MPIPI-Recharged",-0.7224,-0.8983,-0.3928,20,,bootstrap over variants,-0.72,1.0
+hnRNPA1 variants,bremer_rho_aro_MPIPI-Recharged,"Spearman rho of Rg with the number of Aromatic residues, MPIPI-Recharged",-0.5001,-0.7944,-0.081,20,,bootstrap over variants,-0.5,1.0
+hnRNPA1 variants,bremer_rho_arg_exp,"Spearman rho of Rg with the number of Arginine, SAXS",-0.0239,-0.4656,0.4557,20,,bootstrap over variants,-0.02,1.0
+hnRNPA1 variants,bremer_rho_aro_exp,"Spearman rho of Rg with the number of Aromatic residues, SAXS",-0.0121,-0.4274,0.3687,20,,bootstrap over variants,-0.01,1.0
+hnRNPA1 variants,bremer_diff_r_C2_minus_MR,"Pearson r with SAXS across variants, CALVADOS-2 minus MPIPI-Recharged",0.8703,0.3375,1.3421,20,,paired bootstrap over variants,,
+hnRNPA1 variants,bremer_diff_mare_MR_minus_C2,"mean absolute relative error of Rg, MPIPI-Recharged minus CALVADOS-2",8.9659,5.8218,12.3874,20,%,paired bootstrap over variants,,
+hnRNPA1 variants,bremer_diff_rhoarg_MR_minus_SAXS,"Spearman rho of Rg with the number of Arginine, MPIPI-Recharged minus SAXS",-0.6986,-1.1855,-0.131,20,,paired bootstrap over variants,,
+hnRNPA1 variants,bremer_diff_rhoaro_MR_minus_SAXS,"Spearman rho of Rg with the number of Aromatic residues, MPIPI-Recharged minus SAXS",-0.488,-1.0206,0.1124,20,,paired bootstrap over variants,,
+Delta-nu models,cv_lnN,"cross-validated R2 of delta-nu, length only",1.4453,0.9643,1.9441,10282,%,cluster bootstrap (CD-HIT 40% clusters),1.4,1.0
+Delta-nu models,cv_comp_lin,"cross-validated R2 of delta-nu, composition, charge and length, linear (29 terms)",36.2243,33.9502,38.1665,10282,%,cluster bootstrap (CD-HIT 40% clusters),36.2,1.0
+Delta-nu models,cv_comp_quad,"cross-validated R2 of delta-nu, composition with squared and pairwise terms (57 terms)",48.3017,45.3557,50.9968,10282,%,cluster bootstrap (CD-HIT 40% clusters),48.3,1.0
+Delta-nu models,cv_b2_lin,"cross-validated R2 of delta-nu, mean dB2 and length (2 terms)",36.1664,33.9713,38.1271,10282,%,cluster bootstrap (CD-HIT 40% clusters),36.2,1.0
+Delta-nu models,cv_b2_9,"cross-validated R2 of delta-nu, dB2, B2 of CALVADOS-2 and length with squares and products (9 terms)",48.3459,45.4379,51.0878,10282,%,cluster bootstrap (CD-HIT 40% clusters),48.3,1.0
+Delta-nu models,cv_b2_class,"cross-validated R2 of delta-nu, the eleven pair classes as mean dB2, and length",41.3001,38.2964,43.8237,10282,%,cluster bootstrap (CD-HIT 40% clusters),41.3,1.0
+Delta-nu models,cv_b2_frac,"cross-validated R2 of delta-nu, the eleven pair classes as pair fractions only, and length",34.5061,31.6162,37.083,10282,%,cluster bootstrap (CD-HIT 40% clusters),34.5,1.0
+Delta-nu models,cv_comp_plus_b2_9,"cross-validated R2 of delta-nu, composition (57) plus the nine-term B2 model",53.0573,50.2376,55.8525,10282,%,cluster bootstrap (CD-HIT 40% clusters),53.1,1.0
+Delta-nu models,cv_shared,share of the variance explained by either the nine-term B2 or the 57-term composition model that is shared,90.1634,87.0187,91.4077,10282,%,cluster bootstrap (CD-HIT 40% clusters),90.0,1.0
+Delta-nu models,cv_class_b2_9,"out-of-fold R2 inside the contested class, nine-term B2 model",56.9962,49.8453,63.5382,709,%,cluster bootstrap (CD-HIT 40% clusters),57.0,1.0
+Delta-nu models,cv_class_comp_quad,"out-of-fold R2 inside the contested class, 57-term composition model",53.1005,47.1576,58.8891,709,%,cluster bootstrap (CD-HIT 40% clusters),53.1,1.0
+Delta-nu models,cv_class_diff,difference of the two inside the contested class (B2 minus composition),3.8956,-1.7061,8.8199,709,%,cluster bootstrap (CD-HIT 40% clusters),,
+B2 and composition,b2_r,Pearson r of the mean dB2 with delta-nu,0.598,0.58,0.6156,10282,,cluster bootstrap (CD-HIT 40% clusters),0.598,1.0
+B2 and composition,b2_rho,Spearman rho of the mean dB2 with delta-nu,0.6171,0.6036,0.6302,10282,,cluster bootstrap (CD-HIT 40% clusters),0.617,1.0
+B2 and composition,b2_r_class,Pearson r of the mean dB2 with delta-nu inside the contested class,0.6747,0.6243,0.722,10282,,cluster bootstrap (CD-HIT 40% clusters),0.675,1.0
+B2 and composition,argaro_var_share,share of the variance of the per-sequence mean dB2 carried by its Arginine-aromatic term,21.6102,19.7052,23.5624,10282,%,cluster bootstrap (CD-HIT 40% clusters),22.0,1.0
+B2 and composition,dB2_class_minus_rest,mean dB2 of the contested class minus the rest (nm3),-0.0277,-0.0312,-0.024,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.0277,1.0
+B2 and composition,argaro_class_minus_rest,"the Arginine-aromatic term of the mean dB2, contested class minus the rest (nm3)",-0.0284,-0.031,-0.0259,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.0284,1.0
+B2 and composition,dnu_rho_faro,Spearman rho of delta-nu with the Aromatic fraction,-0.3737,-0.3909,-0.3559,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.37,1.0
+B2 and composition,dnu_rho_hydropathy,Spearman rho of delta-nu with mean hydropathy,0.3692,0.3528,0.3863,10282,,cluster bootstrap (CD-HIT 40% clusters),0.37,1.0
+B2 and composition,dnu_loa_low_ok,"lower limit of agreement of nu, sequences with both fits R2 >= 0.99",-0.0488,-0.0506,-0.0471,10282,,cluster bootstrap (CD-HIT 40% clusters),-0.049,1.0
+B2 and composition,dnu_loa_high_ok,"upper limit of agreement of nu, sequences with both fits R2 >= 0.99",0.0632,0.062,0.0644,10282,,cluster bootstrap (CD-HIT 40% clusters),0.063,1.0
+B2 and composition,taxon_alone_R2,variance of delta-nu explained by taxon alone,1.0042,0.6462,1.5366,10282,%,cluster bootstrap (CD-HIT 40% clusters),1.0,1.0
+B2 and composition,taxon_adds_R2,variance of delta-nu added by taxon once the composition model with squared and pairwise terms is known,0.1667,0.0766,0.3176,10282,%,cluster bootstrap (CD-HIT 40% clusters),0.2,1.0
+Contacts,pipi_median_c2,"median pi-pi contact frequency, CALVADOS-2",0.0063,0.006,0.0066,6513,,cluster bootstrap (CD-HIT 40% clusters),0.006,1.0
+Contacts,pipi_median_mr,"median pi-pi contact frequency, MPIPI-Recharged",0.0207,0.02,0.0211,6513,,cluster bootstrap (CD-HIT 40% clusters),0.021,1.0
+Contacts,pipi_ratio_medians,"ratio of the medians, pi-pi contacts, MPIPI-Recharged / CALVADOS-2",3.263,3.1571,3.3882,6513,,cluster bootstrap (CD-HIT 40% clusters),,
+Contacts,pipi_median_ratio,"median of the per-sequence ratios, pi-pi contacts",2.6541,2.5942,2.7264,6513,,cluster bootstrap (CD-HIT 40% clusters),,
+Contacts,pipi_rho_dnu,"Spearman rho of delta-nu with the log contact ratio, pi-pi",-0.3005,-0.3232,-0.2782,6513,,cluster bootstrap (CD-HIT 40% clusters),-0.3,1.0
+Contacts,catpi_median_c2,"median cation-pi contact frequency, CALVADOS-2",0.0082,0.008,0.0084,8244,,cluster bootstrap (CD-HIT 40% clusters),0.008,1.0
+Contacts,catpi_median_mr,"median cation-pi contact frequency, MPIPI-Recharged",0.0196,0.0192,0.02,8244,,cluster bootstrap (CD-HIT 40% clusters),0.02,1.0
+Contacts,catpi_ratio_medians,"ratio of the medians, cation-pi contacts, MPIPI-Recharged / CALVADOS-2",2.3904,2.3482,2.4391,8244,,cluster bootstrap (CD-HIT 40% clusters),,
+Contacts,catpi_median_ratio,"median of the per-sequence ratios, cation-pi contacts",2.2061,2.1825,2.2321,8244,,cluster bootstrap (CD-HIT 40% clusters),,
+Contacts,catpi_rho_dnu,"Spearman rho of delta-nu with the log contact ratio, cation-pi",-0.3898,-0.4084,-0.3705,8244,,cluster bootstrap (CD-HIT 40% clusters),-0.39,1.0
+Contacts,argaro_rho_catpi,Spearman rho of the Arginine-aromatic dB2 term with the log cation-pi contact ratio,-0.3539,-0.3738,-0.3343,8244,,cluster bootstrap (CD-HIT 40% clusters),-0.35,1.0
+Other properties,prop_ree,Pearson r of end-to-end distance between force fields,0.9533,0.9487,0.9574,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_delta,Pearson r of asphericity between force fields,0.7918,0.7817,0.8014,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_A0,Pearson r of Flory prefactor between force fields,0.7798,0.7357,0.8212,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_fragmentation_index,Pearson r of fragmentation index between force fields,0.5618,0.5434,0.58,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_global_efficiency,Pearson r of global efficiency between force fields,0.5955,0.578,0.6141,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_avg_clustering,Pearson r of clustering between force fields,0.6161,0.6008,0.6324,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_transitivity,Pearson r of transitivity between force fields,0.6888,0.6784,0.6996,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Other properties,prop_degree_assortativity,Pearson r of degree assortativity between force fields,0.883,0.8786,0.8871,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+957-sequence MPIPI-GG subset,gg_r_c2_gg,"Pearson r of nu, CALVADOS-2 vs MPIPI-GG",0.7143,0.6769,0.7505,957,,cluster bootstrap (CD-HIT 40% clusters),0.714,1.0
+957-sequence MPIPI-GG subset,gg_r_c2_mr,"Pearson r of nu, CALVADOS-2 vs MPIPI-Recharged, same sequences",0.7214,0.6785,0.7598,957,,cluster bootstrap (CD-HIT 40% clusters),0.721,1.0
+957-sequence MPIPI-GG subset,gg_r_gg_mr,"Pearson r of nu, MPIPI-GG vs MPIPI-Recharged",0.7775,0.7409,0.8126,957,,cluster bootstrap (CD-HIT 40% clusters),0.777,1.0
+957-sequence MPIPI-GG subset,gg_loa_low_gg,"lower limit of agreement of nu, MPIPI-GG minus CALVADOS-2",-0.0681,-0.0744,-0.0624,957,,cluster bootstrap (CD-HIT 40% clusters),,
+957-sequence MPIPI-GG subset,gg_loa_high_gg,"upper limit of agreement of nu, MPIPI-GG minus CALVADOS-2",0.0714,0.0653,0.0778,957,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2,"median PAE correlation, CALVADOS-2",0.8385,0.836,0.8407,9982,,cluster bootstrap (CD-HIT 40% clusters),0.838,1.0
+PAE,pae_med_mr,"median PAE correlation, MPIPI-Recharged",0.8386,0.8362,0.8408,9982,,cluster bootstrap (CD-HIT 40% clusters),0.839,1.0
+PAE,pae_diff_mean,"mean per-sequence PAE correlation, CALVADOS-2 minus MPIPI-Recharged",0.001,0.0006,0.0013,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_r_c2_mr,Pearson r between the per-sequence PAE correlations of the two force fields,0.984,0.9821,0.9855,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_share_mr_better,share of sequences whose PAE correlation is higher under MPIPI-Recharged,44.8808,43.9286,45.8728,9982,%,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Mammals,"median PAE correlation, CALVADOS-2, Mammals",0.834,0.826,0.8394,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Mammals,"median PAE correlation, MPIPI-Recharged, Mammals",0.8336,0.8264,0.8416,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Fungi,"median PAE correlation, CALVADOS-2, Fungi",0.811,0.8039,0.8185,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Fungi,"median PAE correlation, MPIPI-Recharged, Fungi",0.8086,0.8029,0.8183,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Plants,"median PAE correlation, CALVADOS-2, Plants",0.8245,0.8198,0.8278,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Plants,"median PAE correlation, MPIPI-Recharged, Plants",0.8221,0.8178,0.8277,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Protists,"median PAE correlation, CALVADOS-2, Protists",0.8012,0.793,0.8119,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Protists,"median PAE correlation, MPIPI-Recharged, Protists",0.809,0.7999,0.8153,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Bacteria,"median PAE correlation, CALVADOS-2, Bacteria",0.8695,0.8651,0.8725,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Bacteria,"median PAE correlation, MPIPI-Recharged, Bacteria",0.8693,0.8655,0.8733,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_c2_Viruses,"median PAE correlation, CALVADOS-2, Viruses",0.8604,0.8547,0.8654,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+PAE,pae_med_mr_Viruses,"median PAE correlation, MPIPI-Recharged, Viruses",0.8588,0.8518,0.8661,9982,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,rg_rel_class,"Rg of MPIPI-Recharged relative to CALVADOS-2 (geometric mean), contested class",-4.8562,-5.9229,-3.8162,10282,%,cluster bootstrap (CD-HIT 40% clusters),-4.9,1.0
+Contested class,rg_rel_rest,"the same, all other sequences",2.9922,2.823,3.1462,10282,%,cluster bootstrap (CD-HIT 40% clusters),3.0,1.0
+Contested class,rg_rel_class_fitok,"the same, contested chains whose Flory fits reach R2 >= 0.99 in both force fields",0.5316,-0.0891,1.1326,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,rg_rel_class_fitpoor,"the same, contested chains with a poor fit in at least one force field",-19.6792,-21.5975,-17.7534,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,rg_rel_rest_fitok,"the same, other sequences whose fits reach R2 >= 0.99 in both",4.2017,4.0646,4.3281,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,dnu_class_fitok,"mean delta-nu, contested chains with both fits R2 >= 0.99 (delta-nu)",-0.0088,-0.0118,-0.0057,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,dnu_class_fitpoor,"mean delta-nu, contested chains with a poor fit in at least one force field",-0.1251,-0.143,-0.108,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,dnu_rest_fitok,"mean delta-nu, other sequences with both fits R2 >= 0.99",0.0082,0.0076,0.0088,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,dnu_rest_fitpoor,"mean delta-nu, other sequences with a poor fit in at least one force field",-0.0477,-0.0544,-0.0409,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,dnu_class_minus_rest_fitok,"mean delta-nu of the contested class minus the rest, fits R2 >= 0.99 in both force fields",-0.0169,-0.0201,-0.0138,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,class_gap_share_from_poor_fits,share of the contested-minus-rest gap in mean delta-nu that disappears when poorly fitted chains are removed,57.8456,49.4063,65.5535,10282,%,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,lowfit_class,"share with a Flory fit R2 < 0.99 in at least one force field, contested class",24.5416,21.4083,27.8016,10282,%,cluster bootstrap (CD-HIT 40% clusters),25.0,1.0
+Contested class,lowfit_rest,"the same, all other sequences",9.4955,8.9123,10.071,10282,%,cluster bootstrap (CD-HIT 40% clusters),9.0,1.0
+Contested class,protist_100_150_share_lt_m005,share of the Protists of 100-150 residues compacted by more than 0.05 in nu,29.7659,24.4966,35.2071,10282,%,cluster bootstrap (CD-HIT 40% clusters),29.8,1.0
+Contested class,class_mean_Mammals,"mean delta-nu inside the contested class, Mammals",-0.0526,-0.0812,-0.0281,63,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,class_mean_Fungi,"mean delta-nu inside the contested class, Fungi",-0.0959,-0.16,-0.0361,25,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,class_mean_Plants,"mean delta-nu inside the contested class, Plants",-0.0228,-0.0307,-0.0153,304,,cluster bootstrap (CD-HIT 40% clusters),-0.023,1.0
+Contested class,class_mean_Protists,"mean delta-nu inside the contested class, Protists",-0.13,-0.163,-0.0967,27,,cluster bootstrap (CD-HIT 40% clusters),-0.13,1.0
+Contested class,class_mean_Bacteria,"mean delta-nu inside the contested class, Bacteria",-0.0345,-0.0477,-0.0226,188,,cluster bootstrap (CD-HIT 40% clusters),,
+Contested class,class_mean_Viruses,"mean delta-nu inside the contested class, Viruses",-0.0372,-0.0471,-0.0284,102,,cluster bootstrap (CD-HIT 40% clusters),,
+Swap of Arg/aromatic pairs,swap_contested_before,"mean delta-nu before the swap, contested chains",-0.0409,-0.0588,-0.0235,100,,cluster bootstrap over the 300 swap sequences,-0.041,1.0
+Swap of Arg/aromatic pairs,swap_contested_after,"mean delta-nu after the Arginine/aromatic swap, contested chains",0.0141,0.008,0.0195,100,,cluster bootstrap over the 300 swap sequences,0.014,1.0
+Swap of Arg/aromatic pairs,swap_contested_change,"mean change of delta-nu by the swap, contested chains",0.055,0.0404,0.0705,100,,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_contested_share_before,"share with |delta-nu| > 0.05 before the swap, contested chains",28.0,19.2652,36.6674,100,%,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_contested_share_after,"share with |delta-nu| > 0.05 after the swap, contested chains",6.0,1.9413,10.8911,100,%,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_control_before,"mean delta-nu before the swap, control chains",0.0057,-0.0016,0.0123,100,,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_control_after,"mean delta-nu after the Arginine/aromatic swap, control chains",0.0213,0.0162,0.0264,100,,cluster bootstrap over the 300 swap sequences,0.021,1.0
+Swap of Arg/aromatic pairs,swap_control_change,"mean change of delta-nu by the swap, control chains",0.0156,0.0091,0.0232,100,,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_control_share_before,"share with |delta-nu| > 0.05 before the swap, control chains",11.0,5.3097,17.6471,100,%,cluster bootstrap over the 300 swap sequences,,
+Swap of Arg/aromatic pairs,swap_control_share_after,"share with |delta-nu| > 0.05 after the swap, control chains",12.0,5.7687,18.5567,100,%,cluster bootstrap over the 300 swap sequences,,
+AlphaFold2 criterion,af2_full,share of chains with an AlphaFold2 model that form one disordered region,75.5257,74.654,76.4295,9606,%,cluster bootstrap (CD-HIT 40% clusters),75.5,1.0
+AlphaFold2 criterion,af2_res_idr,share of residues in disordered regions by the AlphaFold2 criterion,86.426,85.8223,87.024,9606,%,cluster bootstrap (CD-HIT 40% clusters),86.0,1.0
+AlphaFold2 criterion,af2_none,share of chains with no disordered region by the AlphaFold2 criterion,13.731,13.0294,14.4241,9606,%,cluster bootstrap (CD-HIT 40% clusters),13.7,1.0
+AlphaFold2 criterion,domain_any,share of chains overlapping UniProt domain annotations,4.8531,4.4447,5.2811,10282,%,cluster bootstrap (CD-HIT 40% clusters),4.9,1.0
+AlphaFold2 criterion,r_full,"Pearson r of nu between force fields, chains forming one disordered region",0.7564,0.7373,0.7748,7255,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_part,"Pearson r of nu between force fields, chains at least partly folded by AlphaFold2",0.8848,0.8617,0.906,2351,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,rho_aro_full,"Spearman rho of delta-nu with the Aromatic fraction, chains forming one disordered region",-0.3994,-0.4187,-0.3792,7255,,cluster bootstrap (CD-HIT 40% clusters),-0.4,1.0
+AlphaFold2 criterion,rho_aro_part,"Spearman rho of delta-nu with the Aromatic fraction, chains at least partly folded by AlphaFold2",-0.2655,-0.3025,-0.2256,2351,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Mammals,"Pearson r of nu between force fields, Mammals, chains forming one disordered region",0.7395,0.6859,0.7907,1038,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_part_Mammals,"Pearson r of nu between force fields, Mammals, chains at least partly folded",0.8348,0.7255,0.9142,323,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,lys_ratio_Mammals,"ratio of median Lysine fraction, partly folded over one region, Mammals",1.7972,1.5238,2.1477,1361,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Fungi,"Pearson r of nu between force fields, Fungi, chains forming one disordered region",0.6189,0.5618,0.6841,1058,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_part_Fungi,"Pearson r of nu between force fields, Fungi, chains at least partly folded",0.6602,0.5828,0.7566,479,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,lys_ratio_Fungi,"ratio of median Lysine fraction, partly folded over one region, Fungi",1.4861,1.3086,1.63,1537,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Plants,"Pearson r of nu between force fields, Plants, chains forming one disordered region",0.7619,0.7281,0.7966,2150,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_part_Plants,"Pearson r of nu between force fields, Plants, chains at least partly folded",0.7956,0.7263,0.867,288,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,lys_ratio_Plants,"ratio of median Lysine fraction, partly folded over one region, Plants",2.5457,2.1584,2.7222,2438,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Protists,"Pearson r of nu between force fields, Protists, chains forming one disordered region",0.7892,0.751,0.8243,774,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_part_Protists,"Pearson r of nu between force fields, Protists, chains at least partly folded",0.7943,0.721,0.8652,241,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,lys_ratio_Protists,"ratio of median Lysine fraction, partly folded over one region, Protists",1.9565,1.5182,2.3721,1015,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Bacteria,"Pearson r of nu between force fields, Bacteria, chains forming one disordered region",0.7085,0.6647,0.7565,1951,,cluster bootstrap (CD-HIT 40% clusters),0.709,1.0
+AlphaFold2 criterion,r_part_Bacteria,"Pearson r of nu between force fields, Bacteria, chains at least partly folded",0.9525,0.9364,0.966,907,,cluster bootstrap (CD-HIT 40% clusters),0.952,1.0
+AlphaFold2 criterion,lys_ratio_Bacteria,"ratio of median Lysine fraction, partly folded over one region, Bacteria",2.2837,1.9764,2.5715,2858,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,r_full_Viruses,"Pearson r of nu between force fields, Viruses, chains forming one disordered region",0.8575,0.7892,0.9063,284,,cluster bootstrap (CD-HIT 40% clusters),0.857,1.0
+AlphaFold2 criterion,r_part_Viruses,"Pearson r of nu between force fields, Viruses, chains at least partly folded",0.8619,0.8075,0.919,113,,cluster bootstrap (CD-HIT 40% clusters),,
+AlphaFold2 criterion,lys_ratio_Viruses,"ratio of median Lysine fraction, partly folded over one region, Viruses",3.0492,2.0749,4.8711,397,,cluster bootstrap (CD-HIT 40% clusters),,
+Within the contested class,eta_raw,"share of the within-class variance of delta-nu explained by taxon, raw",7.9762,4.4277,14.5914,709,%,cluster bootstrap (CD-HIT 40% clusters),8.0,1.0
+Within the contested class,eta_resid,share of the within-class variance of the composition-model residual explained by taxon,4.1962,2.0743,9.65,709,%,cluster bootstrap (CD-HIT 40% clusters),4.0,1.0
+Within the contested class,kw_p,Kruskal-Wallis p of the composition-model residual across taxa inside the class (no interval),0.0,,,709,,cluster bootstrap (CD-HIT 40% clusters),7e-06,1.0
+Within the contested class,adj_Mammals,"mean composition-model residual of delta-nu inside the class, Mammals",0.01,-0.0151,0.0319,63,,cluster bootstrap (CD-HIT 40% clusters),0.01,1.0
+Within the contested class,big_Mammals,share of Mammals sequences with |delta-nu| > 0.1,2.8655,2.0074,3.7171,1361,%,cluster bootstrap (CD-HIT 40% clusters),2.9,1.0
+Within the contested class,adj_Fungi,"mean composition-model residual of delta-nu inside the class, Fungi",-0.0368,-0.0774,-0.0011,25,,cluster bootstrap (CD-HIT 40% clusters),-0.037,1.0
+Within the contested class,big_Fungi,share of Fungi sequences with |delta-nu| > 0.1,3.123,2.327,4.0,1537,%,cluster bootstrap (CD-HIT 40% clusters),3.1,1.0
+Within the contested class,adj_Plants,"mean composition-model residual of delta-nu inside the class, Plants",-0.0019,-0.0075,0.0034,304,,cluster bootstrap (CD-HIT 40% clusters),-0.002,1.0
+Within the contested class,big_Plants,share of Plants sequences with |delta-nu| > 0.1,4.4299,3.612,5.2481,2438,%,cluster bootstrap (CD-HIT 40% clusters),4.4,1.0
+Within the contested class,adj_Protists,"mean composition-model residual of delta-nu inside the class, Protists",-0.0359,-0.0593,-0.0134,27,,cluster bootstrap (CD-HIT 40% clusters),-0.036,1.0
+Within the contested class,big_Protists,share of Protists sequences with |delta-nu| > 0.1,9.3133,7.5973,11.0283,1063,%,cluster bootstrap (CD-HIT 40% clusters),9.3,1.0
+Within the contested class,adj_Bacteria,"mean composition-model residual of delta-nu inside the class, Bacteria",-0.0138,-0.021,-0.0075,188,,cluster bootstrap (CD-HIT 40% clusters),-0.014,1.0
+Within the contested class,big_Bacteria,share of Bacteria sequences with |delta-nu| > 0.1,2.4493,1.8828,3.0272,2858,%,cluster bootstrap (CD-HIT 40% clusters),2.4,1.0
+Within the contested class,adj_Viruses,"mean composition-model residual of delta-nu inside the class, Viruses",0.0071,-0.0018,0.0157,102,,cluster bootstrap (CD-HIT 40% clusters),0.007,1.0
+Within the contested class,big_Viruses,share of Viruses sequences with |delta-nu| > 0.1,4.0,2.8483,5.2742,1025,%,cluster bootstrap (CD-HIT 40% clusters),4.0,1.0
+Within the contested class,prot_aro_ratio,Aromatic fraction of the compacted Protists of 100-150 residues over that of the other Protists of that length,2.4468,2.0896,2.8656,299,,cluster bootstrap (CD-HIT 40% clusters),2.5,0.0
+Within the contested class,prot_lys_ratio,the same for the Lysine fraction,0.4531,0.3465,0.5834,299,,cluster bootstrap (CD-HIT 40% clusters),0.5,0.0
+MPIPI-Recharged and fit quality,rg_len_mr,"variance of Rg explained by length, MPIPI-Recharged",78.3359,76.8791,79.784,10282,%,cluster bootstrap (CD-HIT 40% clusters),78.0,1.0
+MPIPI-Recharged and fit quality,rg_tax_mr,"variance of Rg added by taxon, MPIPI-Recharged",0.14,0.0844,0.2359,10282,%,cluster bootstrap (CD-HIT 40% clusters),0.1,1.0
+MPIPI-Recharged and fit quality,medN_Mammals,"median length, Mammals",77.0,73.0,82.0,1361,residues,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medRg_Mammals,"median Rg under CALVADOS-2, Mammals (nm)",2.5414,2.4559,2.6276,1361,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,mednu_Mammals,"median nu under CALVADOS-2, Mammals",0.545,0.5432,0.5475,1361,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medN_Fungi,"median length, Fungi",103.0,99.0,107.0,1537,residues,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medRg_Fungi,"median Rg under CALVADOS-2, Fungi (nm)",2.9038,2.8342,2.9719,1537,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,mednu_Fungi,"median nu under CALVADOS-2, Fungi",0.5326,0.5303,0.5344,1537,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medN_Plants,"median length, Plants",99.0,96.0,102.0,2438,residues,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medRg_Plants,"median Rg under CALVADOS-2, Plants (nm)",2.7661,2.7185,2.8199,2438,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,mednu_Plants,"median nu under CALVADOS-2, Plants",0.534,0.532,0.5351,2438,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medN_Protists,"median length, Protists",98.0,96.0,100.0,1063,residues,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medRg_Protists,"median Rg under CALVADOS-2, Protists (nm)",2.7736,2.7401,2.8342,1063,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,mednu_Protists,"median nu under CALVADOS-2, Protists",0.5401,0.5377,0.5425,1063,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,medN_Bacteria,"median length, Bacteria",60.0,59.0,61.0,2858,residues,cluster bootstrap (CD-HIT 40% clusters),60.0,1.0
+MPIPI-Recharged and fit quality,medRg_Bacteria,"median Rg under CALVADOS-2, Bacteria (nm)",2.1568,2.1394,2.1731,2858,,cluster bootstrap (CD-HIT 40% clusters),2.16,1.0
+MPIPI-Recharged and fit quality,mednu_Bacteria,"median nu under CALVADOS-2, Bacteria",0.5538,0.5529,0.555,2858,,cluster bootstrap (CD-HIT 40% clusters),0.554,1.0
+MPIPI-Recharged and fit quality,medN_Viruses,"median length, Viruses",59.0,57.0,62.0,1025,residues,cluster bootstrap (CD-HIT 40% clusters),59.0,1.0
+MPIPI-Recharged and fit quality,medRg_Viruses,"median Rg under CALVADOS-2, Viruses (nm)",2.2093,2.1433,2.2803,1025,,cluster bootstrap (CD-HIT 40% clusters),2.21,1.0
+MPIPI-Recharged and fit quality,mednu_Viruses,"median nu under CALVADOS-2, Viruses",0.5558,0.5523,0.5594,1025,,cluster bootstrap (CD-HIT 40% clusters),0.556,1.0
+MPIPI-Recharged and fit quality,fitr2_c2,"median R2 of the Flory fit, CALVADOS-2",0.9988,0.9987,0.9988,10282,,cluster bootstrap (CD-HIT 40% clusters),0.999,1.0
+MPIPI-Recharged and fit quality,fitr2_mr,"median R2 of the Flory fit, MPIPI-Recharged",0.9985,0.9984,0.9985,10282,,cluster bootstrap (CD-HIT 40% clusters),0.998,1.0
+MPIPI-Recharged and fit quality,se_c2,"median block standard error of nu, CALVADOS-2",0.0088,0.0087,0.0089,10282,,cluster bootstrap (CD-HIT 40% clusters),0.009,1.0
+MPIPI-Recharged and fit quality,se_mr,"median block standard error of nu, MPIPI-Recharged",0.0087,0.0086,0.0088,10282,,cluster bootstrap (CD-HIT 40% clusters),0.009,1.0
+MPIPI-Recharged and fit quality,half_c2,"median difference of nu between the two halves of a run, CALVADOS-2",0.0132,0.0128,0.0135,10282,,cluster bootstrap (CD-HIT 40% clusters),0.013,1.0
+MPIPI-Recharged and fit quality,half_mr,"median difference of nu between the two halves, MPIPI-Recharged",0.013,0.0127,0.0134,10282,,cluster bootstrap (CD-HIT 40% clusters),,
+MPIPI-Recharged and fit quality,low_c2,"share of Flory fits with R2 < 0.99, CALVADOS-2",5.427,4.9893,5.8743,10282,%,cluster bootstrap (CD-HIT 40% clusters),5.4,1.0
+MPIPI-Recharged and fit quality,low_mr,"share of Flory fits with R2 < 0.99, MPIPI-Recharged",9.5701,9.006,10.1439,10282,%,cluster bootstrap (CD-HIT 40% clusters),9.6,1.0
+"SAXS, further",within_all_CALVADOS-2,"share of the 77 constructs within 0.05 of the experimental nu_eff, CALVADOS-2",94.8052,89.2843,98.8099,77,%,cluster bootstrap over proteins,95.0,1.0
+"SAXS, further",within_prim_CALVADOS-2,"share of the 63 primary constructs within 0.05 of the experimental nu_eff, CALVADOS-2",96.8254,92.0635,100.0,63,%,cluster bootstrap over proteins,,
+"SAXS, further",vir_mare_CALVADOS-2,"mean absolute relative error of Rg, 13 primary Viral constructs, CALVADOS-2",10.5827,6.7985,16.3053,13,%,cluster bootstrap over proteins,10.6,1.0
+"SAXS, further",vir_r_CALVADOS-2,"Pearson r of Rg with SAXS, 13 primary Viral constructs, CALVADOS-2",0.967,0.8903,0.9993,13,,cluster bootstrap over proteins,0.97,1.0
+"SAXS, further",vir_dnu_CALVADOS-2,"mean deviation in nu_eff, 13 primary Viral constructs, CALVADOS-2",-0.0222,-0.04,-0.0094,13,,cluster bootstrap over proteins,-0.022,1.0
+"SAXS, further",vir_rel_CALVADOS-2,"mean deviation in nu_eff of the Viral constructs minus that of the 50 non-Viral primary constructs, CALVADOS-2",-0.0199,-0.0381,-0.0052,13,,cluster bootstrap over proteins,-0.02,1.0
+"SAXS, further",within_all_MPIPI-GG,"share of the 77 constructs within 0.05 of the experimental nu_eff, MPIPI-GG",94.8052,89.1892,98.7952,77,%,cluster bootstrap over proteins,95.0,1.0
+"SAXS, further",within_prim_MPIPI-GG,"share of the 63 primary constructs within 0.05 of the experimental nu_eff, MPIPI-GG",95.2381,89.5522,100.0,63,%,cluster bootstrap over proteins,,
+"SAXS, further",vir_mare_MPIPI-GG,"mean absolute relative error of Rg, 13 primary Viral constructs, MPIPI-GG",8.5127,6.0742,11.9092,13,%,cluster bootstrap over proteins,,
+"SAXS, further",vir_r_MPIPI-GG,"Pearson r of Rg with SAXS, 13 primary Viral constructs, MPIPI-GG",0.9631,0.8543,0.9991,13,,cluster bootstrap over proteins,,
+"SAXS, further",vir_dnu_MPIPI-GG,"mean deviation in nu_eff, 13 primary Viral constructs, MPIPI-GG",-0.0089,-0.0262,0.0039,13,,cluster bootstrap over proteins,,
+"SAXS, further",vir_rel_MPIPI-GG,"mean deviation in nu_eff of the Viral constructs minus that of the 50 non-Viral primary constructs, MPIPI-GG",-0.0192,-0.038,-0.004,13,,cluster bootstrap over proteins,-0.019,1.0
+"SAXS, further",within_all_MPIPI-Recharged,"share of the 77 constructs within 0.05 of the experimental nu_eff, MPIPI-Recharged",92.2078,85.5072,97.619,77,%,cluster bootstrap over proteins,92.0,1.0
+"SAXS, further",within_prim_MPIPI-Recharged,"share of the 63 primary constructs within 0.05 of the experimental nu_eff, MPIPI-Recharged",92.0635,84.507,98.2759,63,%,cluster bootstrap over proteins,,
+"SAXS, further",vir_mare_MPIPI-Recharged,"mean absolute relative error of Rg, 13 primary Viral constructs, MPIPI-Recharged",8.4614,4.7636,13.1163,13,%,cluster bootstrap over proteins,,
+"SAXS, further",vir_r_MPIPI-Recharged,"Pearson r of Rg with SAXS, 13 primary Viral constructs, MPIPI-Recharged",0.9815,0.8849,0.9987,13,,cluster bootstrap over proteins,,
+"SAXS, further",vir_dnu_MPIPI-Recharged,"mean deviation in nu_eff, 13 primary Viral constructs, MPIPI-Recharged",-0.0189,-0.0327,-0.0092,13,,cluster bootstrap over proteins,-0.019,1.0
+"SAXS, further",vir_rel_MPIPI-Recharged,"mean deviation in nu_eff of the Viral constructs minus that of the 50 non-Viral primary constructs, MPIPI-Recharged",-0.0257,-0.0413,-0.012,13,,cluster bootstrap over proteins,-0.026,1.0
+"SAXS, further",gp_c2_high,"mean signed error of Rg, CALVADOS-2, high Gly+Pro third of the 53 independent constructs",1.6917,-4.6087,7.0907,20,%,cluster bootstrap over proteins,1.7,1.0
+"SAXS, further",gp_mr_high,"mean signed error of Rg, MPIPI-Recharged, high Gly+Pro third of the 53 independent constructs",8.0798,0.9269,15.0198,20,%,cluster bootstrap over proteins,8.1,1.0
+"SAXS, further",gp_gsp_high,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro swap, high Gly+Pro third of the 53 independent constructs",5.8519,-1.0154,12.8471,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_ga_high,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro and aliphatic swap, high Gly+Pro third of the 53 independent constructs",-1.1863,-7.3137,6.0735,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_c2_mid,"mean signed error of Rg, CALVADOS-2, mid Gly+Pro third of the 53 independent constructs",-7.0845,-12.6123,-2.8152,13,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_mr_mid,"mean signed error of Rg, MPIPI-Recharged, mid Gly+Pro third of the 53 independent constructs",-3.5226,-8.5633,2.4238,13,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_gsp_mid,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro swap, mid Gly+Pro third of the 53 independent constructs",-4.9602,-10.1435,1.0946,13,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_ga_mid,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro and aliphatic swap, mid Gly+Pro third of the 53 independent constructs",-10.6767,-16.5281,-3.8361,13,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_c2_low,"mean signed error of Rg, CALVADOS-2, low Gly+Pro third of the 53 independent constructs",-3.8571,-8.1474,1.2331,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_mr_low,"mean signed error of Rg, MPIPI-Recharged, low Gly+Pro third of the 53 independent constructs",-3.4619,-7.3906,0.1733,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_gsp_low,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro swap, low Gly+Pro third of the 53 independent constructs",-4.0422,-7.6921,-0.4792,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_ga_low,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro and aliphatic swap, low Gly+Pro third of the 53 independent constructs",-9.4233,-13.057,-5.8966,20,%,cluster bootstrap over proteins,,
+"SAXS, further",gp_dev_mr_all,"mean signed error of Rg, MPIPI-Recharged, top Gly+Pro third of all 77 constructs",8.8662,2.4786,15.0605,26,%,cluster bootstrap over proteins,8.9,1.0
+"SAXS, further",gp_dev_gsp_all,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro swap, top Gly+Pro third of all 77 constructs",6.4463,0.454,12.4775,26,%,cluster bootstrap over proteins,6.4,1.0
+"SAXS, further",gp_dev_ga_all,"mean signed error of Rg, MPIPI-Recharged with the Gly/Ser/Pro and aliphatic swap, top Gly+Pro third of all 77 constructs",-0.4476,-5.7423,5.6185,26,%,cluster bootstrap over proteins,-0.4,1.0
+"SAXS, further",gp_share_gsp,share of the mean deviation of MPIPI-Recharged in the top Gly+Pro third of all 77 constructs that the Gly/Ser/Pro swap removes,27.2935,14.91,79.3811,26,%,cluster bootstrap over proteins,28.0,1.0
+"SAXS, further",gp_shift_ga_all_mid,"mean change of Rg by the Gly/Ser/Pro and aliphatic swap, middle third of all 77 constructs",-6.7071,-8.3286,-4.8029,25,%,cluster bootstrap over proteins,-6.0,0.0
+"SAXS, further",gp_shift_ga_all_low,"mean change of Rg by the Gly/Ser/Pro and aliphatic swap, bottom third of all 77 constructs",-5.1857,-6.6042,-3.7698,26,%,cluster bootstrap over proteins,-6.0,0.0
+hnRNPA1 variants,bremer_rho_lys_SAXS,"Spearman rho of Rg with the number of Lysine residues, SAXS",0.4121,-0.1743,0.7313,20,,bootstrap over variants,0.41,1.0
+hnRNPA1 variants,bremer_rho_acid_SAXS,"Spearman rho of Rg with the number of acidic residues, SAXS",0.5749,0.1969,0.8015,20,,bootstrap over variants,0.57,1.0
+hnRNPA1 variants,bremer_rho_lys_CALVADOS-2,"Spearman rho of Rg with the number of Lysine residues, CALVADOS-2",0.3668,-0.1169,0.6826,20,,bootstrap over variants,0.37,1.0
+hnRNPA1 variants,bremer_rho_acid_CALVADOS-2,"Spearman rho of Rg with the number of acidic residues, CALVADOS-2",0.4776,0.0089,0.7972,20,,bootstrap over variants,0.48,1.0
+hnRNPA1 variants,bremer_rho_lys_MPIPI-Recharged,"Spearman rho of Rg with the number of Lysine residues, MPIPI-Recharged",0.3571,-0.0872,0.6932,20,,bootstrap over variants,0.36,1.0
+hnRNPA1 variants,bremer_rho_acid_MPIPI-Recharged,"Spearman rho of Rg with the number of acidic residues, MPIPI-Recharged",-0.5119,-0.7792,-0.1797,20,,bootstrap over variants,-0.51,1.0

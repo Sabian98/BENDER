@@ -1,0 +1,52 @@
+constructs with a measured profile and runs in all three force fields: 77; runs per force field: CALVADOS-2 77, MPIPI-Recharged 77, MPIPI-GG 77
+
+Median reduced chi-squared, reported errors (95% interval over proteins), share below 2 and below 5
+  bead-level Debye         CALVADOS-2       3.52 [1.92, 5.87]  below 2: 39% [28, 51]  below 5: 59% [49, 69]
+  bead-level Debye         MPIPI-Recharged  5.08 [2.91, 6.97]  below 2: 25% [15, 37]  below 5: 50% [40, 60]
+  bead-level Debye         MPIPI-GG         3.17 [2.44, 4.30]  below 2: 34% [24, 45]  below 5: 66% [55, 76]
+  FoXS, c1 = 1, c2 = 0     CALVADOS-2       3.13 [1.77, 4.93]  below 2: 39% [27, 51]  below 5: 61% [50, 70]
+  FoXS, c1 = 1, c2 = 0     MPIPI-Recharged  4.84 [2.58, 6.93]  below 2: 26% [16, 38]  below 5: 51% [41, 61]
+  FoXS, c1 = 1, c2 = 0     MPIPI-GG         3.17 [1.90, 4.38]  below 2: 39% [29, 51]  below 5: 64% [54, 75]
+  FoXS, c1 and c2 fitted   CALVADOS-2       2.21 [1.43, 3.28]  below 2: 47% [34, 59]  below 5: 67% [57, 77]
+  FoXS, c1 and c2 fitted   MPIPI-Recharged  3.38 [2.13, 5.24]  below 2: 38% [28, 49]  below 5: 59% [49, 69]
+  FoXS, c1 and c2 fitted   MPIPI-GG         2.16 [1.66, 3.43]  below 2: 46% [36, 57]  below 5: 70% [59, 79]
+Force-field comparison (reported errors); ratio of chi-squared to CALVADOS-2 (median) and share of constructs with lower chi-squared than CALVADOS-2
+  bead-level Debye         MPIPI-Recharged ratio 1.07 [1.00, 1.24] lower 38% [26, 51] | MPIPI-GG ratio 0.94 [0.77, 1.00] lower 61% [48, 73]
+  bead-level Debye         lowest chi-squared of the three: CALVADOS-2 33% [20, 45], MPIPI-Recharged 20% [11, 29], MPIPI-GG 47% [36, 59]
+  FoXS, c1 = 1, c2 = 0     MPIPI-Recharged ratio 1.03 [0.98, 1.26] lower 39% [27, 53] | MPIPI-GG ratio 0.96 [0.84, 1.02] lower 58% [45, 72]
+  FoXS, c1 = 1, c2 = 0     lowest chi-squared of the three: CALVADOS-2 36% [22, 49], MPIPI-Recharged 20% [11, 29], MPIPI-GG 45% [33, 57]
+  FoXS, c1 and c2 fitted   MPIPI-Recharged ratio 1.03 [0.97, 1.20] lower 42% [30, 56] | MPIPI-GG ratio 0.99 [0.90, 1.05] lower 53% [40, 66]
+  FoXS, c1 and c2 fitted   lowest chi-squared of the three: CALVADOS-2 38% [25, 51], MPIPI-Recharged 24% [14, 34], MPIPI-GG 38% [28, 49]
+
+Median reduced chi-squared, 2% error floor (95% interval over proteins), share below 2 and below 5
+  bead-level Debye         CALVADOS-2       1.76 [1.21, 2.47]  below 2: 51% [38, 62]  below 5: 70% [59, 80]
+  bead-level Debye         MPIPI-Recharged  2.34 [1.55, 3.52]  below 2: 42% [32, 53]  below 5: 71% [61, 82]
+  bead-level Debye         MPIPI-GG         1.63 [1.30, 2.00]  below 2: 61% [50, 72]  below 5: 82% [73, 90]
+  FoXS, c1 = 1, c2 = 0     CALVADOS-2       1.61 [1.15, 2.34]  below 2: 57% [45, 68]  below 5: 71% [61, 81]
+  FoXS, c1 = 1, c2 = 0     MPIPI-Recharged  2.34 [1.56, 3.38]  below 2: 45% [36, 55]  below 5: 68% [57, 78]
+  FoXS, c1 = 1, c2 = 0     MPIPI-GG         1.48 [1.16, 2.17]  below 2: 60% [49, 71]  below 5: 82% [73, 90]
+  FoXS, c1 and c2 fitted   CALVADOS-2       1.26 [1.02, 1.85]  below 2: 65% [54, 75]  below 5: 77% [67, 86]
+  FoXS, c1 and c2 fitted   MPIPI-Recharged  2.07 [1.22, 2.71]  below 2: 49% [38, 60]  below 5: 74% [64, 84]
+  FoXS, c1 and c2 fitted   MPIPI-GG         1.28 [1.08, 1.79]  below 2: 62% [52, 72]  below 5: 84% [76, 92]
+Force-field comparison (2% error floor); ratio of chi-squared to CALVADOS-2 (median) and share of constructs with lower chi-squared than CALVADOS-2
+  bead-level Debye         MPIPI-Recharged ratio 1.08 [0.96, 1.21] lower 40% [28, 53] | MPIPI-GG ratio 0.96 [0.83, 1.03] lower 56% [44, 69]
+  bead-level Debye         lowest chi-squared of the three: CALVADOS-2 35% [22, 47], MPIPI-Recharged 16% [8, 24], MPIPI-GG 49% [38, 61]
+  FoXS, c1 = 1, c2 = 0     MPIPI-Recharged ratio 1.10 [1.00, 1.24] lower 39% [27, 52] | MPIPI-GG ratio 0.97 [0.87, 1.03] lower 57% [44, 71]
+  FoXS, c1 = 1, c2 = 0     lowest chi-squared of the three: CALVADOS-2 35% [22, 48], MPIPI-Recharged 14% [7, 23], MPIPI-GG 51% [40, 63]
+  FoXS, c1 and c2 fitted   MPIPI-Recharged ratio 1.04 [0.98, 1.21] lower 42% [29, 55] | MPIPI-GG ratio 1.00 [0.93, 1.09] lower 48% [35, 62]
+  FoXS, c1 and c2 fitted   lowest chi-squared of the three: CALVADOS-2 42% [28, 54], MPIPI-Recharged 22% [13, 32], MPIPI-GG 36% [26, 48]
+
+Effect of the solvent terms (chi-squared with fitted c1, c2 over chi-squared of the bead-level curve and over FoXS with c1 = 1, c2 = 0; 2% floor; median)
+  CALVADOS-2       over Debye 0.94 [0.86, 0.96]; over c1 = 1, c2 = 0 0.92 [0.85, 0.94]
+  MPIPI-Recharged  over Debye 0.89 [0.79, 0.94]; over c1 = 1, c2 = 0 0.90 [0.79, 0.95]
+  MPIPI-GG         over Debye 0.96 [0.88, 0.98]; over c1 = 1, c2 = 0 0.94 [0.89, 0.97]
+
+Fitted solvent parameters (median; share at the FoXS limits c1 = 0.95 or 1.05, c2 = -0.5 or 2.0)
+  CALVADOS-2       c1 1.05, c2 1.50; c1 at a limit in 92%, c2 at a limit in 87%
+  MPIPI-Recharged  c1 1.05, c2 1.00; c1 at a limit in 91%, c2 at a limit in 86%
+  MPIPI-GG         c1 1.05, c2 -0.50; c1 at a limit in 87%, c2 at a limit in 75%
+
+Back-mapping quality (per run averages over 50 frames)
+  CALVADOS-2       backbone deviation 0.28 A (largest 2.65 A); frames with a remaining steric conflict 37%; mirror-image residues fixed per frame 9.4; Rg of all atoms minus Rg of C-alpha beads 0.27 A (median)
+  MPIPI-Recharged  backbone deviation 0.29 A (largest 3.00 A); frames with a remaining steric conflict 35%; mirror-image residues fixed per frame 9.8; Rg of all atoms minus Rg of C-alpha beads 0.15 A (median)
+  MPIPI-GG         backbone deviation 0.30 A (largest 2.65 A); frames with a remaining steric conflict 36%; mirror-image residues fixed per frame 10.5; Rg of all atoms minus Rg of C-alpha beads 0.22 A (median)
