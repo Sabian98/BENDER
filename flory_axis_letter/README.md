@@ -1,10 +1,16 @@
 # Taking Charge across the Tree of Life: Universal Flory Scaling of Intrinsically Disordered Proteins
 
-Code for the letter by T. Rahman and V. N. Uversky (manuscript for *The Journal of Physical Chemistry Letters*). The
+Code for the letter by T. Rahman and V. N. Uversky, published in *The Journal of Physical Chemistry Letters*
+([doi:10.1021/acs.jpclett.6c03795](https://doi.org/10.1021/acs.jpclett.6c03795)). The
 letter orders the IDPs of BENDER from six taxa by their Flory exponent ν in CALVADOS-2, Mpipi-Recharged and Mpipi-GG
 and asks how charge architecture changes along this axis in each taxon.
 
 Everything runs from the tables in `data/` of this repository, so no trajectories are needed except for Figure 1.
+
+If you use this code or its results, please cite
+
+> Rahman, T.; Uversky, V. N. Taking Charge across the Tree of Life: Universal Flory Scaling of Intrinsically
+> Disordered Proteins. *J. Phys. Chem. Lett.* 2026, DOI: 10.1021/acs.jpclett.6c03795.
 
 ```bash
 conda activate bender
